@@ -1,0 +1,237 @@
+/* VehicleCard.css */
+.vehicle-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.vehicle-image-container {
+    position: relative;
+    overflow: hidden;
+    height: 220px;
+}
+
+.vehicle-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.vehicle-card:hover .vehicle-image {
+    transform: scale(1.08);
+}
+
+.vehicle-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.6) 100%);
+    opacity: 0.6;
+}
+
+.vehicle-badges {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    gap: 8px;
+}
+
+.status-badge {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.vehicle-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.vehicle-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.vehicle-name {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #1a1a1a;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+.vehicle-category {
+    font-size: 0.85rem;
+    color: #888;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+    display: block;
+}
+
+.vehicle-price-container {
+    text-align: right;
+}
+
+.vehicle-price {
+    font-size: 1.4rem;
+    color: #0066ff;
+    font-weight: 800;
+    display: block;
+}
+
+.price-period {
+    font-size: 0.85rem;
+    color: #888;
+    font-weight: 500;
+}
+
+.divider {
+    height: 1px;
+    background: #f0f0f0;
+    margin: 10px 0 20px 0;
+}
+
+.vehicle-specs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.vehicle-spec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.vehicle-spec:hover {
+    background: #f0f7ff;
+    transform: translateY(-2px);
+}
+
+.vehicle-spec svg {
+    color: #0066ff;
+    font-size: 1.2rem;
+}
+
+.vehicle-spec span {
+    font-size: 0.75rem;
+    color: #555;
+    font-weight: 600;
+}
+
+.vehicle-features-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.feature-pill {
+    padding: 6px 12px;
+    background: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: #666;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.feature-pill:hover {
+    border-color: #0066ff;
+    color: #0066ff;
+}
+
+.card-footer {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.rating-container {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff9e6;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.rating-score {
+    font-weight: 700;
+    color: #1a1a1a;
+    font-size: 0.9rem;
+}
+
+.btn-view-details {
+    flex: 1;
+    padding: 14px 20px;
+    background: linear-gradient(135deg, #0066ff 0%, #0056b3 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-view-details:hover {
+    box-shadow: 0 6px 20px rgba(0, 102, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-arrow {
+    transition: transform 0.3s ease;
+}
+
+.btn-view-details:hover .btn-arrow {
+    transform: translateX(4px);
+}

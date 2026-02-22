@@ -1,0 +1,250 @@
+/* components/admin/LocationManager.css */
+
+.location-manager-container {
+    margin-top: 2rem;
+}
+
+.location-manager-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #E2E8F0;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #8B5CF6, #3B82F6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.location-content-wrapper {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+    .location-content-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Common Card Style */
+.location-form-card,
+.location-list-card {
+    background: rgba(30, 41, 59, 0.7);
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.location-form-card h3,
+.location-list-card h3 {
+    margin: 0 0 1.5rem 0;
+    font-size: 1.125rem;
+    color: #E2E8F0;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.875rem;
+    color: #94A3B8;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.location-manager-container .form-group input,
+.location-manager-container .form-group select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 8px;
+    color: #F1F5F9 !important;
+    font-size: 0.875rem;
+    transition: all 0.2s;
+}
+
+.location-manager-container .form-group input::placeholder,
+.location-manager-container .form-group select::placeholder {
+    color: #CBD5E1 !important;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.btn-submit {
+    flex: 1;
+    padding: 0.75rem;
+    background: linear-gradient(135deg, #3B82F6, #2563EB);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.btn-cancel {
+    padding: 0.75rem 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    color: #94A3B8;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #E2E8F0;
+}
+
+/* List Styles */
+.locations-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.location-item {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    transition: all 0.2s;
+}
+
+.location-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transform: translateY(-2px);
+}
+
+.location-info {
+    flex: 1;
+}
+
+.location-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.location-header h4 {
+    margin: 0;
+    color: #E2E8F0;
+    font-size: 1rem;
+}
+
+.location-address {
+    margin: 0 0 0.25rem 0;
+    color: #94A3B8;
+    font-size: 0.875rem;
+}
+
+.location-contact {
+    margin: 0;
+    color: #64748B;
+    font-size: 0.75rem;
+}
+
+.status-badge {
+    font-size: 0.625rem;
+    padding: 0.125rem 0.5rem;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.status-badge.active {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10B981;
+}
+
+.location-item:hover .status-badge.active {
+    background: rgba(16, 185, 129, 0.3);
+    color: #10B981;
+    opacity: 1;
+}
+
+.status-badge.inactive {
+    background: rgba(100, 116, 139, 0.2);
+    color: #94A3B8;
+}
+
+.location-item:hover .status-badge.inactive {
+    background: rgba(100, 116, 139, 0.3);
+    color: #94A3B8;
+    opacity: 1;
+}
+
+.location-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-left: 1rem;
+}
+
+.btn-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: rgba(255, 255, 255, 0.05);
+    color: #94A3B8;
+}
+
+.btn-icon:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #E2E8F0;
+}
+
+.btn-icon.delete:hover {
+    background: rgba(239, 68, 68, 0.2);
+    color: #EF4444;
+}
+
+.btn-icon.edit:hover {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60A5FA;
+}
+
+.no-data {
+    color: #94A3B8;
+    text-align: center;
+    padding: 2rem;
+    grid-column: 1 / -1;
+}

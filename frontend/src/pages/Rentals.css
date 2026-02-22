@@ -1,0 +1,206 @@
+/* Rentals.css */
+.rentals-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Inter', sans-serif;
+    color: #1f2937;
+}
+
+.rentals-header {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f3f4f6;
+    padding-bottom: 15px;
+}
+
+.rentals-header h1 {
+    font-size: 2rem;
+    color: #111827;
+}
+
+/* Empty State */
+.no-rentals {
+    text-align: center;
+    padding: 60px;
+    background: #f9fafb;
+    border-radius: 12px;
+    color: #6b7280;
+}
+
+.no-rentals p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.browse-btn {
+    background: #4f46e5;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.browse-btn:hover {
+    background: #4338ca;
+}
+
+/* Booking List */
+.rentals-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rental-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    /* Flex layout */
+    gap: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.rental-card:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+.rental-image-wrapper {
+    flex-shrink: 0;
+    width: 180px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.rental-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.rental-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rental-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10 auto;
+    /* Push content */
+}
+
+.vehicle-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0;
+}
+
+.booking-ref {
+    font-size: 0.85rem;
+    color: #9ca3af;
+    margin-top: 4px;
+}
+
+/* Status Badge */
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-badge.confirmed {
+    background: #def7ec;
+    color: #03543f;
+}
+
+.status-badge.cancelled {
+    background: #fde8e8;
+    color: #9b1c1c;
+}
+
+.status-badge.completed {
+    background: #edf2f7;
+    color: #4a5568;
+}
+
+/* Rental Details Grid */
+.rental-details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.detail-col h4 {
+    font-size: 0.8rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.detail-col p {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #374151;
+    margin: 0;
+}
+
+.rental-actions {
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid #f3f4f6;
+    padding-top: 15px;
+}
+
+.cancel-btn {
+    background: white;
+    border: 1px solid #ef4444;
+    color: #ef4444;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.cancel-btn:hover {
+    background: #fef2f2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .rental-card {
+        flex-direction: column;
+    }
+
+    .rental-image-wrapper {
+        width: 100%;
+        height: 150px;
+    }
+
+    .rental-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .rental-details-grid {
+        grid-template-columns: 1fr;
+    }
+}

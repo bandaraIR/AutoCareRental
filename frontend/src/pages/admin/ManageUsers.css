@@ -1,0 +1,314 @@
+/* Pages/admin/ManageUsers.css */
+
+/* Dark Container matching AdminDashboard */
+.manage-users-container.dark {
+    background: #0F172A;
+    min-height: calc(100vh - 80px);
+    /* Adjust based on navbar height if needed */
+    padding: 1.5rem;
+    color: #E2E8F0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.manage-users-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    background: linear-gradient(135deg, #8B5CF6, #3B82F6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+}
+
+.manage-users-header p {
+    color: #94A3B8;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Tabs */
+.users-tabs {
+    display: flex;
+    background: #1E293B;
+    /* Solid Slate-800 */
+    padding: 0.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
+    width: fit-content;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.tab-btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid transparent;
+    /* To prevent sizing shift */
+    background: transparent;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #94A3B8;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.tab-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tab-btn.active {
+    background: linear-gradient(135deg, #8B5CF6, #3B82F6);
+    color: white;
+    font-weight: 600;
+}
+
+/* Table Layout */
+.users-table-container {
+    background: rgba(30, 41, 59, 0.7);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.users-table th {
+    padding: 1rem 1.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    color: #94A3B8;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    letter-spacing: 0.05em;
+}
+
+.users-table td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: #E2E8F0;
+    font-size: 0.875rem;
+    vertical-align: middle;
+}
+
+.users-table tr:last-child td {
+    border-bottom: none;
+}
+
+.users-table tr:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* User Cell */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.user-avatar-small {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #8B5CF6, #3B82F6);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+}
+
+.user-info-small {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-weight: 600;
+    color: #E2E8F0;
+    font-size: 0.875rem;
+}
+
+.role-badge {
+    font-size: 0.75rem;
+    color: #94A3B8;
+    text-transform: uppercase;
+}
+
+/* Contact Info */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+}
+
+.phone-text {
+    color: #94A3B8;
+    font-size: 0.8rem;
+}
+
+/* Status Badge List */
+.status-badge-list {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-badge-list.active {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10B981;
+}
+
+.status-badge-list.blocked {
+    background: rgba(239, 68, 68, 0.2);
+    color: #EF4444;
+}
+
+/* Actions */
+.table-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.action-btn-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: rgba(255, 255, 255, 0.05);
+    color: #94A3B8;
+}
+
+.action-btn-icon:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #E2E8F0;
+}
+
+.action-btn-icon.block:hover {
+    background: rgba(245, 158, 11, 0.2);
+    color: #F59E0B;
+}
+
+.action-btn-icon.unblock:hover {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10B981;
+}
+
+.action-btn-icon.delete:hover {
+    background: rgba(239, 68, 68, 0.2);
+    color: #EF4444;
+}
+
+.no-data {
+    text-align: center;
+    padding: 3rem;
+    color: #94A3B8;
+}
+
+/* Alerts overwrites for dark mode */
+.alert {
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.alert-success {
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: #10B981;
+}
+
+.alert-error {
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #EF4444;
+}
+
+/* Create Admin Button */
+.create-admin-btn {
+    background: linear-gradient(135deg, #8B5CF6, #3B82F6);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.create-admin-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.manage-users-header h1 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.manage-users-header p {
+    color: #aaa;
+    font-size: 16px;
+}
+
+/* Tabs */
+.users-tabs {
+    display: flex;
+    background: rgba(30, 41, 59, 0.7);
+    padding: 4px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    margin-top: 32px;
+    /* Added spacing */
+    width: fit-content;
+    border: 1px solid #333;
+    backdrop-filter: blur(10px);
+}
+
+.tab-btn {
+    padding: 8px 16px;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    font-weight: 500;
+    color: #888;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tab-btn.active {
+    background: #2196F3;
+    color: white;
+    font-weight: 600;
+}
